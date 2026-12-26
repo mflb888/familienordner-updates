@@ -1,0 +1,9 @@
+{
+  "code": 1,
+  "name": "0.1.0",
+  "datei": "familie-0.1.0.apk",
+  "sha256": "e1b182b6d181b7046f5f6cf32a09cb05d99fea206cfd7a9d039c69054970ffbe",
+  "neu": [
+    "Erste Version mit App-Sperre, Ampel und automatischen Updates"
+  ]
+}
