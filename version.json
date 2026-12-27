@@ -1,12 +1,9 @@
 {
-  "code": 12,
-  "name": "0.9.0",
-  "datei": "familie-0.9.0.apk",
-  "sha256": "b46624099f693d634770ca33a5215ab7292db2200b17e365eb37185ec5d53386",
+  "code": 13,
+  "name": "0.9.1",
+  "datei": "familie-0.9.1.apk",
+  "sha256": "0de2a17aa7447438c4cd548e694da06a1bb1456bc3159643909d9e32b0db4887",
   "neu": [
-    "Kontoauszug einlesen, Fixkosten erkennen (unter Ausgaben)",
-    "Familien-Postfach lesen und Anhänge ablegen (Seite Post)",
-    "Belege im Chat genauer auslesen lassen",
-    "Warnung, wenn ein Beleg vielleicht schon erfasst ist"
+    "Gelöschtes bleibt dauerhaft im Ordner Papierkorb, in Google Drive und OneDrive"
   ]
 }
