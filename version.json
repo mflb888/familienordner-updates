@@ -1,11 +1,11 @@
 {
-  "code": 8,
-  "name": "0.6.0",
-  "datei": "familie-0.6.0.apk",
-  "sha256": "94415a11b8c53937aea9a86532f06f93f2252f48357d5efe8e2905d44398d4c7",
+  "code": 9,
+  "name": "0.7.0",
+  "datei": "familie-0.7.0.apk",
+  "sha256": "1030af77db8bd408e5de44d4e2e9ba594700fe6547aa4487145619933c21716b",
   "neu": [
-    "Ausgaben: Verlauf, Vergleich und Sparvorschläge",
-    "Steuerpaket mit Belegen und Excel-Liste",
-    "Google Drive in der App ansehen und durchsuchen"
+    "Familienkalender ansehen, anlegen und ändern",
+    "Fristen an Dokumenten und Belegen, die App erinnert daran",
+    "Erinnerungen je Handy einstellbar"
   ]
 }
