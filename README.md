@@ -2,4 +2,4 @@
 
 Hier liegt nur die fertige App. Sie holt sich Updates von hier selbst.
 
-[Version 0.10.0 herunterladen](https://github.com/mflb888/familienordner-updates/raw/main/familie-0.10.0.apk)
+[Version 0.11.0 herunterladen](https://github.com/mflb888/familienordner-updates/raw/main/familie-0.11.0.apk)

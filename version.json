@@ -1,13 +1,11 @@
 {
-  "code": 14,
-  "name": "0.10.0",
-  "datei": "familie-0.10.0.apk",
-  "sha256": "01cf2a590b95194eac62b085ddafdfe74d1d11d1c1a1f3fcea098038e6ac9ff1",
+  "code": 15,
+  "name": "0.11.0",
+  "datei": "familie-0.11.0.apk",
+  "sha256": "c2fe02c077edd4dc85c0721c8eddf95314e3dd0840ab9cf3184fe14a451b1c42",
   "neu": [
-    "Einkaufsbelege genauer: Artikel mit Menge, Rabatt und Gruppe, neu unter Ausgaben der Bereich Einkauf",
-    "Antwort aus dem Chat wird sichtbar übernommen, auch für mehrere Bons auf einmal",
-    "Kontoauszüge auch als PDF",
-    "E-Mails direkt in der App löschen, dafür Gmail bitte einmal neu verbinden",
-    "Neues startet als Beleg, der Papierkorb heißt jetzt _Papierkorb"
+    "Fixkosten: Vorschläge schon ab dem ersten Kontoauszug, die App lernt aus eurem Ja und Nein",
+    "Einnahmen grün, Ausgaben rot, mit Übersicht je Monat",
+    "Widget: unterwegs mit einem Tipp Belege scannen und später bearbeiten"
   ]
 }
