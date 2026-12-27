@@ -1,9 +1,9 @@
 {
-  "code": 1,
-  "name": "0.1.0",
-  "datei": "familie-0.1.0.apk",
-  "sha256": "e1b182b6d181b7046f5f6cf32a09cb05d99fea206cfd7a9d039c69054970ffbe",
+  "code": 2,
+  "name": "0.2.0",
+  "datei": "familie-0.2.0.apk",
+  "sha256": "b6f28c7c0792aa30721a984cb81c6b78198674941cf01ec730e24dc1f6886101",
   "neu": [
-    "Erste Version mit App-Sperre, Ampel und automatischen Updates"
+    "Verbindung mit dem Familien-Konto bei Google"
   ]
 }
