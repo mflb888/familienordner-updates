@@ -1,11 +1,11 @@
 {
-  "code": 7,
-  "name": "0.5.0",
-  "datei": "familie-0.5.0.apk",
-  "sha256": "dbfba7681fed77e857e52a4edcb75d2864fc98b9afd164f80d5d091a3c171726",
+  "code": 8,
+  "name": "0.6.0",
+  "datei": "familie-0.6.0.apk",
+  "sha256": "94415a11b8c53937aea9a86532f06f93f2252f48357d5efe8e2905d44398d4c7",
   "neu": [
-    "Neuer Startbildschirm mit der ganzen Familie",
-    "Tipp auf eine Figur zeigt nur ihre Einträge",
-    "Monatssumme der Belege auf einen Blick"
+    "Ausgaben: Verlauf, Vergleich und Sparvorschläge",
+    "Steuerpaket mit Belegen und Excel-Liste",
+    "Google Drive in der App ansehen und durchsuchen"
   ]
 }
