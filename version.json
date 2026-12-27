@@ -1,9 +1,12 @@
 {
-  "code": 3,
-  "name": "0.2.1",
-  "datei": "familie-0.2.1.apk",
-  "sha256": "cc999d4d2c60b3e9ef3d2aa0da7fa5bbc75d08e0c1384bb077d182cd573241a5",
+  "code": 4,
+  "name": "0.3.0",
+  "datei": "familie-0.3.0.apk",
+  "sha256": "81f3e39d496dbe91863f1f57e7b557399101de8b21211936f90ab12a45abae92",
   "neu": [
-    "Updates zeigen jetzt Fortschritt und Fehler an und brechen beim zweiten Tippen nicht mehr ab"
+    "Belege und Dokumente scannen, Text wird am Handy gelesen",
+    "Ablegen nach Person und Kategorie, Steuer mit Aufteilung",
+    "Suche auch mit halben Wörtern",
+    "Verbindung prüfen zeigt ein Ergebnis"
   ]
 }
