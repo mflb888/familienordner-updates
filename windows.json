@@ -1,0 +1,12 @@
+{
+  "code": 1,
+  "name": "1.0.0",
+  "datei": "familienordner-1.0.0.msi",
+  "sha256": "d1a69c1e55018d5cf506619fcf826257f478d6bf2c8c71a507e4baadeb3d1f0d",
+  "signatur": "SR45Uuu6NfoKKJI7jPhfrdRfGZ4FnOhl1iE/IVdilBa8fOGaOk/AjNOJHEMQndUi3z2p0dFgxRx52WMfgrmmXH8fqw3S3/qyEb3KeEzwfn/35vKcLItc2S1X+CV1IGRwC7XIBvgAZvjKbcs6iHUs5vUKgTDsFSyr23X6jgCcbIRoOkWZ4ymuntRowLfcYWgJRutAhJ5Lq6tFYs2JzdzUOrZ9O2VKrYjIMnvCwhYCylAFuKO9xSjelgVMfNjDVJ9N52ULchf2MiC4peF4Xzjed2dnHIcZ7lZZ3eRwqjoko3D3eNqw892UkFISMlGNk5q/S/QIPois5INYqAQ1/V6sA4YUOn98EcO6kHFNpMc4FZAlGMZpBXpfKKGlkm7SKtB5kFkqC3AUSHvWBnriegQMwdCH2uWeSC6Ecsy4dxFYFboHqfwSELlQS7LrGod0DsKrWHnxFPRB0kChgkavMfcCqBivGvRG8mSe1K17TJj0/hS4pdK21V1VvsrxV2j8NzCWYPWx8DX+HVlvsjsoup7S3Pv5pj5QXHEUAxA7jySyldKrUF0BvJouSQxvCwBgtVFkz7/j9rboE12uuVnDJ9ewpfH4aBtjQ6n1eYigC5Hl1D8VUQAr7GhlrU0EiAW9xNbVhZJQjWr1GeK2D3K6v/FuvI+40zBFRJCyWaGHYU2iHUo=",
+  "neu": [
+    "Erste Version für Windows",
+    "Suchen, ansehen, sortieren und auswerten am großen Bildschirm",
+    "PDFs und Fotos einfach ins Fenster ziehen"
+  ]
+}
