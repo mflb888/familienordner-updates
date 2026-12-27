@@ -1,11 +1,12 @@
 {
-  "code": 11,
-  "name": "0.8.1",
-  "datei": "familie-0.8.1.apk",
-  "sha256": "4741c6afa3465aa6d7665e4265ecc44b4eb02f2289e466ed7d7aada1acf4832b",
+  "code": 12,
+  "name": "0.9.0",
+  "datei": "familie-0.9.0.apk",
+  "sha256": "b46624099f693d634770ca33a5215ab7292db2200b17e365eb37185ec5d53386",
   "neu": [
-    "Fortschrittsbalken beim Update, auf jeder Seite sichtbar",
-    "Mitteilung, sobald die neue Version fertig installiert ist",
-    "Nach dem Update steht hier, was neu ist"
+    "Kontoauszug einlesen, Fixkosten erkennen (unter Ausgaben)",
+    "Familien-Postfach lesen und Anhänge ablegen (Seite Post)",
+    "Belege im Chat genauer auslesen lassen",
+    "Warnung, wenn ein Beleg vielleicht schon erfasst ist"
   ]
 }
