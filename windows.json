@@ -1,12 +1,10 @@
 {
-  "code": 1,
-  "name": "1.0.0",
-  "datei": "familienordner-1.0.0.msi",
-  "sha256": "d1a69c1e55018d5cf506619fcf826257f478d6bf2c8c71a507e4baadeb3d1f0d",
-  "signatur": "SR45Uuu6NfoKKJI7jPhfrdRfGZ4FnOhl1iE/IVdilBa8fOGaOk/AjNOJHEMQndUi3z2p0dFgxRx52WMfgrmmXH8fqw3S3/qyEb3KeEzwfn/35vKcLItc2S1X+CV1IGRwC7XIBvgAZvjKbcs6iHUs5vUKgTDsFSyr23X6jgCcbIRoOkWZ4ymuntRowLfcYWgJRutAhJ5Lq6tFYs2JzdzUOrZ9O2VKrYjIMnvCwhYCylAFuKO9xSjelgVMfNjDVJ9N52ULchf2MiC4peF4Xzjed2dnHIcZ7lZZ3eRwqjoko3D3eNqw892UkFISMlGNk5q/S/QIPois5INYqAQ1/V6sA4YUOn98EcO6kHFNpMc4FZAlGMZpBXpfKKGlkm7SKtB5kFkqC3AUSHvWBnriegQMwdCH2uWeSC6Ecsy4dxFYFboHqfwSELlQS7LrGod0DsKrWHnxFPRB0kChgkavMfcCqBivGvRG8mSe1K17TJj0/hS4pdK21V1VvsrxV2j8NzCWYPWx8DX+HVlvsjsoup7S3Pv5pj5QXHEUAxA7jySyldKrUF0BvJouSQxvCwBgtVFkz7/j9rboE12uuVnDJ9ewpfH4aBtjQ6n1eYigC5Hl1D8VUQAr7GhlrU0EiAW9xNbVhZJQjWr1GeK2D3K6v/FuvI+40zBFRJCyWaGHYU2iHUo=",
+  "code": 2,
+  "name": "1.0.1",
+  "datei": "familienordner-1.0.1.msi",
+  "sha256": "0ff231f088d1d39acb4180a91158089f341be5040ba73e547175195f1e078052",
+  "signatur": "eEEkXqdEGLIlxDmSVsCQJPMRB9LFP87I29CpF9zyyPN7tQc/IIkqkyFPF53v3BmhjfC2OPbC2zs1aQ7pCmBGG3JHX9XJ9R9U/8PjqU1swkaTzdgeVkA5wGO3ZlIygVp9sxsRp3pYrgjDGDnySPgsejAW+rJyxOTzdivDCxCrQXjq9nDYEHB/tIO83q9S3MpLMjmSsoieHAdtUrSACdB84fQfGYKu2HpNG+IjTgX7ncHtZOmWOu8kFz7tYW8MFOcg75KEyRW3zgpipO3LnGmjmcyjPQdUu1/naYmy6qmK8NLCDuvqeF5I6t5mt6Txb40YqX4MZWrzR9XsLlN9mhHm694xoO7f3uAgKbL2cb8eqeEgZuJYJ9Zupaqgfx1TDmsS+eJvAebNUiYxxlFxBXf3C5BatD6BBNj9cVU+5/D3PGZNFKavnONtwgBgKECJPG+KonX8jlyTYUu/nwGDi8/tCPkDjGTI6GVUtDo1t+vZPFLfr6oF7MdMyMRkAi8Ajj2mlZB505dAKPxSblEYZGGGQv5LK2wbwubkAxi/SaFBRcaUMZgb6uimOWE3UOvusRiqfhRANrbLX4uhmdx43Nt5WUH2aa053nFYNlYLo4JVbGT4dvGOcLOF2c8y55gE/HkukBWGddtoI0Qvs5G5Va1ze1LeGKDKm6cZolfZAluljVQ=",
   "neu": [
-    "Erste Version für Windows",
-    "Suchen, ansehen, sortieren und auswerten am großen Bildschirm",
-    "PDFs und Fotos einfach ins Fenster ziehen"
+    "Gelöschtes bleibt dauerhaft im Ordner „_Papierkorb“ der Ablage und wird nie endgültig entfernt"
   ]
 }
