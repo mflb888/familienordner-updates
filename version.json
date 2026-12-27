@@ -1,12 +1,12 @@
 {
-  "code": 4,
-  "name": "0.3.0",
-  "datei": "familie-0.3.0.apk",
-  "sha256": "81f3e39d496dbe91863f1f57e7b557399101de8b21211936f90ab12a45abae92",
+  "code": 5,
+  "name": "0.3.1",
+  "datei": "familie-0.3.1.apk",
+  "sha256": "94f9a78904bfd391e67f430c5d753a6040b7fa7a3cc7ae15bb43ee8c95be3698",
   "neu": [
     "Belege und Dokumente scannen, Text wird am Handy gelesen",
     "Ablegen nach Person und Kategorie, Steuer mit Aufteilung",
     "Suche auch mit halben Wörtern",
-    "Verbindung prüfen zeigt ein Ergebnis"
+    "Neues App-Symbol"
   ]
 }
