@@ -1,10 +1,11 @@
 {
-  "code": 10,
-  "name": "0.8.0",
-  "datei": "familie-0.8.0.apk",
-  "sha256": "2ba3d94a7d5c197a382b7b215312df617d31b823b63838ee2d878e15a7ecdbf3",
+  "code": 11,
+  "name": "0.8.1",
+  "datei": "familie-0.8.1.apk",
+  "sha256": "4741c6afa3465aa6d7665e4265ecc44b4eb02f2289e466ed7d7aada1acf4832b",
   "neu": [
-    "Kopie aller Dokumente und Belege in OneDrive",
-    "Ampel zeigt OneDrive nur auf dem Handy, das die Kopie macht"
+    "Fortschrittsbalken beim Update, auf jeder Seite sichtbar",
+    "Mitteilung, sobald die neue Version fertig installiert ist",
+    "Nach dem Update steht hier, was neu ist"
   ]
 }
