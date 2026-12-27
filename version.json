@@ -1,11 +1,10 @@
 {
-  "code": 9,
-  "name": "0.7.0",
-  "datei": "familie-0.7.0.apk",
-  "sha256": "1030af77db8bd408e5de44d4e2e9ba594700fe6547aa4487145619933c21716b",
+  "code": 10,
+  "name": "0.8.0",
+  "datei": "familie-0.8.0.apk",
+  "sha256": "2ba3d94a7d5c197a382b7b215312df617d31b823b63838ee2d878e15a7ecdbf3",
   "neu": [
-    "Familienkalender ansehen, anlegen und ändern",
-    "Fristen an Dokumenten und Belegen, die App erinnert daran",
-    "Erinnerungen je Handy einstellbar"
+    "Kopie aller Dokumente und Belege in OneDrive",
+    "Ampel zeigt OneDrive nur auf dem Handy, das die Kopie macht"
   ]
 }
