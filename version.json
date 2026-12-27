@@ -1,9 +1,9 @@
 {
-  "code": 2,
-  "name": "0.2.0",
-  "datei": "familie-0.2.0.apk",
-  "sha256": "b6f28c7c0792aa30721a984cb81c6b78198674941cf01ec730e24dc1f6886101",
+  "code": 3,
+  "name": "0.2.1",
+  "datei": "familie-0.2.1.apk",
+  "sha256": "cc999d4d2c60b3e9ef3d2aa0da7fa5bbc75d08e0c1384bb077d182cd573241a5",
   "neu": [
-    "Verbindung mit dem Familien-Konto bei Google"
+    "Updates zeigen jetzt Fortschritt und Fehler an und brechen beim zweiten Tippen nicht mehr ab"
   ]
 }
