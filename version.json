@@ -1,9 +1,13 @@
 {
-  "code": 13,
-  "name": "0.9.1",
-  "datei": "familie-0.9.1.apk",
-  "sha256": "0de2a17aa7447438c4cd548e694da06a1bb1456bc3159643909d9e32b0db4887",
+  "code": 14,
+  "name": "0.10.0",
+  "datei": "familie-0.10.0.apk",
+  "sha256": "01cf2a590b95194eac62b085ddafdfe74d1d11d1c1a1f3fcea098038e6ac9ff1",
   "neu": [
-    "Gelöschtes bleibt dauerhaft im Ordner Papierkorb, in Google Drive und OneDrive"
+    "Einkaufsbelege genauer: Artikel mit Menge, Rabatt und Gruppe, neu unter Ausgaben der Bereich Einkauf",
+    "Antwort aus dem Chat wird sichtbar übernommen, auch für mehrere Bons auf einmal",
+    "Kontoauszüge auch als PDF",
+    "E-Mails direkt in der App löschen, dafür Gmail bitte einmal neu verbinden",
+    "Neues startet als Beleg, der Papierkorb heißt jetzt _Papierkorb"
   ]
 }
