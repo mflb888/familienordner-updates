@@ -1,10 +1,14 @@
 {
-  "code": 2,
-  "name": "1.0.1",
-  "datei": "familienordner-1.0.1.msi",
-  "sha256": "0ff231f088d1d39acb4180a91158089f341be5040ba73e547175195f1e078052",
-  "signatur": "eEEkXqdEGLIlxDmSVsCQJPMRB9LFP87I29CpF9zyyPN7tQc/IIkqkyFPF53v3BmhjfC2OPbC2zs1aQ7pCmBGG3JHX9XJ9R9U/8PjqU1swkaTzdgeVkA5wGO3ZlIygVp9sxsRp3pYrgjDGDnySPgsejAW+rJyxOTzdivDCxCrQXjq9nDYEHB/tIO83q9S3MpLMjmSsoieHAdtUrSACdB84fQfGYKu2HpNG+IjTgX7ncHtZOmWOu8kFz7tYW8MFOcg75KEyRW3zgpipO3LnGmjmcyjPQdUu1/naYmy6qmK8NLCDuvqeF5I6t5mt6Txb40YqX4MZWrzR9XsLlN9mhHm694xoO7f3uAgKbL2cb8eqeEgZuJYJ9Zupaqgfx1TDmsS+eJvAebNUiYxxlFxBXf3C5BatD6BBNj9cVU+5/D3PGZNFKavnONtwgBgKECJPG+KonX8jlyTYUu/nwGDi8/tCPkDjGTI6GVUtDo1t+vZPFLfr6oF7MdMyMRkAi8Ajj2mlZB505dAKPxSblEYZGGGQv5LK2wbwubkAxi/SaFBRcaUMZgb6uimOWE3UOvusRiqfhRANrbLX4uhmdx43Nt5WUH2aa053nFYNlYLo4JVbGT4dvGOcLOF2c8y55gE/HkukBWGddtoI0Qvs5G5Va1ze1LeGKDKm6cZolfZAluljVQ=",
+  "code": 3,
+  "name": "1.1.0",
+  "datei": "familienordner-1.1.0.msi",
+  "sha256": "6634fdb3b2271a7569376b8e1fb493d32b0a40624c30d15ff9e02212c6439379",
+  "signatur": "iqwbooreTYL12gbAUraKxe4h+WlbSa7Pdf88HAXCGwOJszQy+Dv9LnjWgSC1fCU7jQHnwLO9xZ+LkGJ6mN0FxvESnmZdlD6dJUZtASlRpwDR+xmbP8ZX8Ztp2qwS2pA30NkNbXk1e7gxg4vAO2+UrLHc7Z5xhUwWQaq6O2oRWRg4wiImT7VuPFcuq8I/ZJNh5LmS8Lakt+L10O/rmxb9hY3mGI6v5vmOqnpzk0vJkyYhD/cJ3208yuqw2FtwX6gjBEKEA1CEM8psulEXO7WX4/dTP+Vwy+8vL2O+3jyxI1ODIygyUZvN/JX/+TA8n/eDVkF3No42gECouU3H/FaBeVi9jz9A7uhYPSE7HKbKQlZzSdt1dF7u8sDg4UkEG2ZpQgy09+sFhUJGNvAaE2NypIXj5RucJ4SeCUsLltfk1VYmq/S1MZBp80nPpWnM5fzp11CQrwIFIbA4zMI9HXCsBM2Y0atGuOGVYqIPNS3b7SPQk60uVqiXVRhFW1MpbViOaxWGFJyyfWAYOVE5N2c8AKIoT5V0tLLGlibfDzO2tjAfVcDOpNjaEbfZslfyXK8sd/w3uLo/40UBxi5I9ay207rX4OZRga5/nO4lrCdyasTSVlmvr2+j4G4/mhT3FKAbx0x/D223+uR/zKKaEaAOZt0f7VYqgHF3+nIh7Zm3YRQ=",
   "neu": [
-    "Gelöschtes bleibt dauerhaft im Ordner „_Papierkorb“ der Ablage und wird nie endgültig entfernt"
+    "Neue Seiten: Konto, Kalender, Post und Google Drive",
+    "Einkauf im Detail, Fixkosten, Einnahmen und Ausgaben",
+    "Immobilien getrennt von den Familienausgaben",
+    "Kopie nach OneDrive",
+    "Bitte einmal in den Einstellungen neu mit Google verbinden, für Kalender und E-Mails"
   ]
 }
